@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NERF konfigurátor</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- databáze musí být načtená jako první -->
+    <script src="db.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div id="obal">
+        <h1>NERF konfigurátor</h1>
+
+        <p>
+            Vyber primary a secondary zbraň. Potom můžeš kombinaci uložit
+            do oblíbených.
+        </p>
+
+        <div class="radek">
+            <label for="primary">Primary:</label>
+            <select id="primary">
+                <option value="empty">Empty</option>
+                <option value="AR">Assault Rifle</option>
+                <option value="GB">Gun Blade</option>
+            </select>
+        </div>
+
+        <button id="ulozit">Uložit do oblíbených</button>
+        <a href="favorites.html" class="button_link">Oblíbené kombinace</a>
+
+        <h2>Aktuálně vybrané zbraně</h2>
+
+        <div class="zbrane">
+            <div class="karta">
+                <h3 id="Name">Empty</h3>
+                <img id="Img" src="img/Empty.png" alt="Obrazek zbrane">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

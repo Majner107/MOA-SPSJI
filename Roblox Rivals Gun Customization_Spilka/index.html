@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Rivals Gun Customization</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <!-- db.js musi byt pred hlavnim scriptem, abych v nem mohl pouzivat DB funkce -->
+    <script src="db.js" defer></script>
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div>
+        <div id="wrap">
+
+            <div class="Obrazek">
+                    <img id="Img" src="img/Empty.png" alt="Primary zbraň">
+            </div>
+            <div>
+
+                <select id="primary">
+                    <option value="Empty">Empty</option>
+                    <option value="AR">Assault Rifle</option>
+                    <option value="GB">Gun Blade</option>
+                </select>
+            </div>
+            
+            <div>
+                <table>
+                    <tr>
+                        <td>
+                            <H3>Skin:</H3>
+                        </td>
+                        <td>
+                            <label class="switch">
+                            <input type="checkbox" id="skin" />
+                            <span class="slider"></span>
+                            </label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+            <div>
+                <table>
+                    <tr>
+                        <td>
+                            <H3>Wrap:</H3>
+                        </td>
+                        <td>
+                            <label class="switch">
+                            <input type="checkbox" id="Wrap" />
+                            <span class="slider"></span>
+                            </label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+            <div>
+                <button onclick="ulozit()" id="play_btn">Ulozit</button>
+            </div>
+        <div id="tabs">
+            <a href="./index.html" class="tab active">Hra</a> 
+            <a href="./Favorites.html" class="tab">Favorites</a>
+        </div>
+    </div>
+</body>
+</html>

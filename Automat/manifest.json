@@ -1,0 +1,20 @@
+{
+    "name": "PWA Automat",
+    "short_name": "Automat",
+    "destription": "Automat",
+    "start_url": "index.html",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "img/con-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "img/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+    
+}

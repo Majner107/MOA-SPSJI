@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kvadratick_rovnice</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifext" href="manifest.json" />
+    <script src="app.js" defer></script>
+</head>
+<body>
+    
+    <div class="Prevadec">
+        <h1>Převod délky</h1>
+            
+        <br>
+
+        Prevadene cislo
+        <input type="number" id="cislo" placeholder="Zadejte cislo" value="0">
+        
+        Prevod z:
+        <select id="from">
+            <option value='m'>m</option>
+            <option value='km'>km</option>
+            <option value='mm'>mm</option>
+        </select>
+        prevod do:
+        <select id="to">
+            <option value='m'>m</option>
+            <option value='km'>km</option>
+            <option value='mm'>mm</option>
+        </select>
+        <br>
+        <button id="convert"onclick="convert()">Převést</button>
+        <br>
+        <div class="result" id="result" >Vysledek</div>
+    </div>
+    
+    
+</body>
+</html>

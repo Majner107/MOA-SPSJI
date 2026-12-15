@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name ="viewport" constent="width=device-width, initial-scale=1.0">
+    <title>Bulb</title>
+    <link rel="stylesheet" href = "style.css">
+    <link rel="manifest" href="manifest.json">
+    <script src="app.js" defer></script> 
+</head>
+<body>
+    <div>
+        <div id="wrap">
+            <H1>Cinkacka</H1>
+            <div>Aktualni sazka: <span id="cur_bet_span">xxx</span></div>
+                <div id=>
+                    <input type="number" id="cur_bet_input">
+                    <button onclick="changeBet()">Nastavit sazku</button>
+                </div>
+                <div id="slots">
+                    <div class="slot">X</div>
+                    <div class="slot">X</div>
+                    <div class="slot">X</div>
+                </div>
+            
+            <div>
+                <button onclick="play()">tocit</button>
+                <button onclick="autoPlay()">tocit</button>
+            </div>
+            <div id="result_div">vysledek</div>
+
+            
+        </div>
+        <div id="tabs">
+            <a href="account.html" class="tab">ucet</a>
+            <a href="index.html" class="tab active">Cinkacka</a>
+            <a href="setup.html" class="tab">Setup</a>
+        </div>
+    </div>
+</body>
+</html>

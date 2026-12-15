@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Kamen, Nuzky, Papir</title>
+    <link rel="stylesheet" href = "style.css">
+    <link rel="manifest" href="manifest.json">
+    <script src="app.js" defer></script> 
+</head>
+<body>
+
+    <div>  
+            <h1>Kamen, Nuzky, papir, Tapir, Spock</h1>
+            <h2>Hrac</h2>
+            <div>
+                <table>
+                    <tr> 
+                        <td>Kamen:</td>
+                        <td><input type="radio" name="hrac" value="Kamen" checked></td>
+                        
+                    </tr>
+                    <tr>
+                        <td>Nuzky:</td>
+                        <td><input type="radio" name="hrac" value="Nuzky"></td>
+                    </tr>
+                    <tr>
+                        <td>Papir:</td>
+                        <td><input type="radio" name="hrac" value="Papir"></td>
+                    </tr>
+                    <tr>
+                        <td>Tapir:</td>
+                        <td><input type="radio" name="hrac" value="Tapir"></td>
+                    </tr>
+                    <tr>
+                        <td>Spock:</td>
+                        <td><input type="radio" name="hrac" value="Spock"></td>
+                    </tr>
+                </table>
+                <button onclick="hraj()" id="play_btn">Hraj</button>
+            </div>
+            <h2>Pocitac</h2>
+                <div id="cpu_div"></div>
+                <h2>Vysledek</h2>
+                <div id="result_div"></div>
+            <div>
+                <table>
+                    <tr>
+                        <td><a href="index.html" ><button id="Navigation">Hra</button></a></td>
+                        <td><a href="Skore.html" ><button id="Navigation">Skore</button></a></td>
+                    </tr>
+                </table>
+            </div>
+            
+            
+    </div>
+    
+</body>
+</html>

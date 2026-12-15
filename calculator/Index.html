@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifext" href="manifest.json" />
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div>
+        <h1>Counter</h1>
+        <input type="number" id="operand1" placeholder="prvni operand">
+        <select id="operace">
+            <option value="add">Scitani (+)</option>
+            <option value="subtract">Odcitani (-)</option>
+            <option value="multiply">Nasobeni (×)</option>
+            <option value="divide">Deleni (÷)</option>
+        </select>
+
+        <input type="number" id="operand2" placeholder="druhy operand">
+        <button onclick="pocitej()">Spocitat</button>
+        <div id="vysledek">
+            vysledek
+        </div>
+    </div>
+    
+    
+</body>
+</html>

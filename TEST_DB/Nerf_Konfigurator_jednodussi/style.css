@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f6ff;
+    margin: 0;
+    padding: 0;
+}
+
+#obal {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+.radek {
+    margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    width: 100px;
+    font-weight: bold;
+}
+
+select {
+    padding: 7px;
+    width: 180px;
+}
+
+button, .button_link {
+    display: inline-block;
+    background-color: #1f78b4;
+    color: white;
+    padding: 10px;
+    margin: 5px 5px 5px 0;
+    border: 0;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover, .button_link:hover {
+    background-color: #14527c;
+}
+
+.zbrane {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.karta {
+    border: 1px solid #aaaaaa;
+    padding: 10px;
+    width: 250px;
+    text-align: center;
+    background-color: #f7f7f7;
+}
+
+.karta img {
+    max-width: 100%;
+}
+
+.oblKarta {
+    border: 1px solid #aaaaaa;
+    background-color: #f7f7f7;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.oblKarta img {
+    width: 140px;
+    margin-right: 10px;
+    border: 1px solid #cccccc;
+}

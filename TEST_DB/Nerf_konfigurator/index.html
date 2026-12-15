@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NERF Elite 2.0 - Konfigurátor</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <script src="db.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div id="obal">
+        <img src="img/nerfelite2_logo.png" alt="NERF Elite 2.0" id="logo">
+        <h1>NERF Elite 2.0 - Konfigurátor</h1>
+
+        <p>
+            Vyber primary a secondary zbraň. Potom můžeš kombinaci uložit
+            do oblíbených.
+        </p>
+
+        <div class="radek">
+            <label for="primary">Primary:</label>
+            <select id="primary">
+                <option value="empty">Empty</option>
+                <option value="eaglepoint">Eaglepoint</option>
+                <option value="turbine">Turbine</option>
+                <option value="phoenix">Phoenix</option>
+            </select>
+        </div>
+
+        <button id="ulozit">Uložit do oblíbených</button>
+        <a href="favorites.html" class="button_link">Oblíbené kombinace</a>
+
+        <h2>Aktuálně vybrané zbraně</h2>
+
+        <div class="zbrane">
+            <div class="karta">
+                <h3 id="primaryName">Empty</h3>
+                <img id="primaryImg" src="img/empty.png" alt="Primary zbraň">
+            </div>
+
+            <div class="karta">
+                <h3 id="secondaryName">Empty</h3>
+                <img id="secondaryImg" src="img/empty.png" alt="Secondary zbraň">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

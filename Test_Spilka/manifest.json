@@ -1,0 +1,7 @@
+{
+    "name": "Warhammer 40k - Tactical Marine",
+    "short_name": "Warhammer",
+    "description": "Warhammer...",
+    "start_url": "/index.html",
+    "display": "standalone"
+}
